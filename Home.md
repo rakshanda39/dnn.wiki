@@ -133,7 +133,7 @@ By using forward and backward propagation, AI **learns and improves over time**,
 
 ### Open **[Google Colab](https://colab.research.google.com/)**
 
-1️⃣ Open your browser and go to Google Colab.<br>
+1️⃣ Open your browser and go to [Google Colab](https://colab.research.google.com/).<br>
 2️⃣ Click **+ New notebook**.<br>
 
 ---
